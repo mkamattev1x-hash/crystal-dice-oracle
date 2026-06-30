@@ -1,0 +1,6 @@
+.crystal/
+bin/
+lib/
+*.dwarf
+*.o
+*.tmp
